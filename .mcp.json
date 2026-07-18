@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://account.lampyre.io/api/v2/mcp",
       "headers": {
-        "Authorization": "Bearer ${LAMPYRE_API_KEY}"
+        "Authorization": "Bearer ${lpr_HezVhAMu4JJuguDQLzZggcdjHIhsX7QyrRbT}"
       }
     }
   }
