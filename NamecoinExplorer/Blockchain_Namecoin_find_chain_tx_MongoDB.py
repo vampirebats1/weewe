@@ -225,7 +225,7 @@ class NamecoinHistoryChainSearchTXMongoDB(Task):
         return 'Chain search by transaction Namecoin(MongoDB)'
 
     def get_category(self):
-        return "Blockchain:\nNamecoin"
+        return "Blockchain: Namecoin"
 
     def get_description(self):
         return 'Return history operations'

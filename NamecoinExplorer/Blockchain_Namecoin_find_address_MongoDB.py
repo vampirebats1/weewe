@@ -277,7 +277,7 @@ class NamecoinHistoryAddressesMongoDB(Task):
         return 'Explore Namecoin Addresses(MongoDB)'
 
     def get_category(self):
-        return "Blockchain:\nNamecoin"
+        return "Blockchain: Namecoin"
 
     def get_description(self):
         return 'Return history operations\n\nEnter parameters "Addresses"'
