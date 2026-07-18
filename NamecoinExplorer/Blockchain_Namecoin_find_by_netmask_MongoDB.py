@@ -233,7 +233,7 @@ class NamecoinHistoryNetblockMongoDB(Task):
         return 'Explore Namecoin Netblock(MongoDB)'
 
     def get_category(self):
-        return "Blockchain:\nNamecoin"
+        return "Blockchain: Namecoin"
 
     def get_description(self):
         return 'Return history Namecoin Netblock\n\nEnter parameters 195.123.245.0/24'

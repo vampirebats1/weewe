@@ -202,7 +202,7 @@ class NamecoinHistoryIPDomainMongoDB(Task):
         return 'Explore Namecoin IP(MongoDB)'
 
     def get_category(self):
-        return "Blockchain:\nNamecoin"
+        return "Blockchain: Namecoin"
 
     def get_description(self):
         return 'Return history Namecoin IP\n\nEnter parameters "8.8.8.8'

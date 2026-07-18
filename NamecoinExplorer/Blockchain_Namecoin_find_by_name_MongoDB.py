@@ -196,7 +196,7 @@ class NamecoinHistoryDomainIPMongoDB(Task):
         return 'Explore Namecoin names(MongoDB)'
 
     def get_category(self):
-        return "Blockchain:\nNamecoin"
+        return "Blockchain: Namecoin"
 
     def get_description(self):
         return 'Return history Namecoin name\n\nEnter parameters "d/example or example.bit'
